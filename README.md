@@ -12,8 +12,11 @@ I'm trying to build tools that track trends, spot patterns, and send alerts — 
 - **[Wombat-token-list](https://github.com/bosshoggett/Wombat-token-list)**  
   Token registry for the $WOMBAT ecosystem.
 
-- **Stockmarket analysis scripts**  
-  Dozens built — mostly proof of concept. None published (yet).
+- **Stockmarket analysis scripts**    
+  - **Stockmarket analysis scripts**  
+  Built dozens of proof-of-concept scripts for value and growth investing, crypto market cap tracking, and RSI crossover alerts on 7-day and 30-day price SMAs. Also developed price-weighted histogram averaging — calculated as (price ÷ histogram) × price — to normalize MACD swings across assets of different market caps, enabling fair momentum comparison between large and small cap coins. Most are unpublished — yet.
+
+.
 
 ---
 
